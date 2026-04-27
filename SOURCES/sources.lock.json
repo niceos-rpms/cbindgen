@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "cbindgen-0.29.0.tar.gz",
+      "gost12": "c9c1171cccb3400bbb6214ffc67ecc9c98a8431bcf06d3f8a1178d90be29c299",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "cbindgen-0.29.0.tar.gz",
+      "remote_url": "https://github.com/mozilla/cbindgen/archive/v0.29.0/cbindgen-0.29.0.tar.gz",
+      "sha256": "6697f449d4a15d814d991249a611af961c97e36d9344c7ced6df35c5c25b40cc",
+      "size": 241396,
+      "token": "https://github.com/mozilla/cbindgen/archive/v0.29.0/cbindgen-0.29.0.tar.gz",
+      "wanted": "cbindgen-0.29.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "cbindgen",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.29.0-1",
+    "name": "cbindgen",
+    "release": "1",
+    "version": "0.29.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "cbindgen.spec",
+    "gost12": "7d99da78672775eac40591f035ceb71171a8e253ca386bda3b0072319871d177",
+    "preprocessed_sha256": "eedc07f864268c7a304ef4703b31d86cca9d65487f9ef759f2d31a42ffe4e882",
+    "sha256": "67033feb21f45ff24190dafd42fcb78a3a36e8966183caf0c1ec32d714ad784c"
+  }
+}

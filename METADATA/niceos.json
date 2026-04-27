@@ -1,0 +1,111 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:eqrion:cbindgen:*:*:*:*:*:*:*:*",
+      "reason": "github eqrion/cbindgen"
+    },
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:mozilla:cbindgen:*:*:*:*:*:*:*:*",
+      "reason": "github mozilla/cbindgen"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:cbindgen:cbindgen:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cargo",
+      "rust"
+    ],
+    "Provides": [
+      "bundled(cbindgen) = 0.29.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/cbindgen@0.29.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "93e658f18c536f013b2a50004419797d58d181c70edf56400df597e897f6b01f",
+  "metadata_format": 2,
+  "package_dir": "cbindgen",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/cbindgen.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "cbindgen-0.29.0.tar.gz",
+        "gost12": "c9c1171cccb3400bbb6214ffc67ecc9c98a8431bcf06d3f8a1178d90be29c299",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "cbindgen-0.29.0.tar.gz",
+        "remote_url": "https://github.com/mozilla/cbindgen/archive/v0.29.0/cbindgen-0.29.0.tar.gz",
+        "sha256": "6697f449d4a15d814d991249a611af961c97e36d9344c7ced6df35c5c25b40cc",
+        "size": 241396,
+        "token": "https://github.com/mozilla/cbindgen/archive/v0.29.0/cbindgen-0.29.0.tar.gz",
+        "wanted": "cbindgen-0.29.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.29.0-1",
+    "gost12": "7d99da78672775eac40591f035ceb71171a8e253ca386bda3b0072319871d177",
+    "license": "MPL-2.0",
+    "name_tag": "cbindgen",
+    "preprocessed_sha256": "eedc07f864268c7a304ef4703b31d86cca9d65487f9ef759f2d31a42ffe4e882",
+    "release": "1",
+    "sha256": "67033feb21f45ff24190dafd42fcb78a3a36e8966183caf0c1ec32d714ad784c",
+    "summary": "Generate C/C++ headers from Rust definitions",
+    "url": "https://github.com/eqrion/cbindgen",
+    "version": "0.29.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "eqrion/cbindgen",
+      "mozilla/cbindgen"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

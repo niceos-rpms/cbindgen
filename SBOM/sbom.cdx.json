@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/eqrion/cbindgen"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL-2.0"
+          }
+        }
+      ],
+      "name": "cbindgen",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "cbindgen"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.29.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "67033feb21f45ff24190dafd42fcb78a3a36e8966183caf0c1ec32d714ad784c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "93e658f18c536f013b2a50004419797d58d181c70edf56400df597e897f6b01f"
+        }
+      ],
+      "purl": "pkg:rpm/cbindgen@0.29.0-1",
+      "type": "library",
+      "version": "0.29.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6697f449d4a15d814d991249a611af961c97e36d9344c7ced6df35c5c25b40cc"
+        }
+      ],
+      "name": "cbindgen-0.29.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/mozilla/cbindgen/archive/v0.29.0/cbindgen-0.29.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "cbindgen-0.29.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/eqrion/cbindgen"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL-2.0"
+          }
+        }
+      ],
+      "name": "cbindgen",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "cbindgen"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.29.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "67033feb21f45ff24190dafd42fcb78a3a36e8966183caf0c1ec32d714ad784c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "93e658f18c536f013b2a50004419797d58d181c70edf56400df597e897f6b01f"
+        }
+      ],
+      "purl": "pkg:rpm/cbindgen@0.29.0-1",
+      "type": "library",
+      "version": "0.29.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
