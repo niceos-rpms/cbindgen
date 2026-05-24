@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "0.29.0-1"
+          "value": "0.29.2-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "7103523e9fd1bb4340b4a642014d187761791876c611c993f1093ebc3a96b85d"
+          "value": "afb591da70266f3943a58f4e17e750037b3eb22fdd439bb40f822d8909d1098b"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "5e2e940afe4b3242a2d6236e74eca1f314aac9a6b6547c248f197ba71e510660"
+          "value": "5dfe3ddfd083eff5b3025c18624ea67bcaa16ed6d309ac5401cc1f7c39ac9dfc"
         }
       ],
-      "purl": "pkg:rpm/cbindgen@0.29.0-1",
+      "purl": "pkg:rpm/cbindgen@0.29.2-1",
       "type": "library",
-      "version": "0.29.0-1"
+      "version": "0.29.2-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "6697f449d4a15d814d991249a611af961c97e36d9344c7ced6df35c5c25b40cc"
+          "content": "c7d4d610482390c70e471a5682de714967e187ed2f92f2237c317a484a8c7e3a"
         }
       ],
-      "name": "cbindgen-0.29.0.tar.gz",
+      "name": "cbindgen-0.29.2.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/mozilla/cbindgen/archive/v0.29.0/cbindgen-0.29.0.tar.gz"
+          "value": "https://github.com/mozilla/cbindgen/archive/v0.29.2/cbindgen-0.29.2.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "cbindgen-0.29.0.tar.gz"
+          "value": "cbindgen-0.29.2.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "0.29.0-1"
+          "value": "0.29.2-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "7103523e9fd1bb4340b4a642014d187761791876c611c993f1093ebc3a96b85d"
+          "value": "afb591da70266f3943a58f4e17e750037b3eb22fdd439bb40f822d8909d1098b"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "5e2e940afe4b3242a2d6236e74eca1f314aac9a6b6547c248f197ba71e510660"
+          "value": "5dfe3ddfd083eff5b3025c18624ea67bcaa16ed6d309ac5401cc1f7c39ac9dfc"
         }
       ],
-      "purl": "pkg:rpm/cbindgen@0.29.0-1",
+      "purl": "pkg:rpm/cbindgen@0.29.2-1",
       "type": "library",
-      "version": "0.29.0-1"
+      "version": "0.29.2-1"
     },
     "tools": [
       {

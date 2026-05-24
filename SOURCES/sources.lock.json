@@ -6,16 +6,16 @@
   },
   "items": [
     {
-      "dst_name": "cbindgen-0.29.0.tar.gz",
-      "gost12": "c9c1171cccb3400bbb6214ffc67ecc9c98a8431bcf06d3f8a1178d90be29c299",
+      "dst_name": "cbindgen-0.29.2.tar.gz",
+      "gost12": "a7f84445dbab36df7b5e503ab25f16882b868269446e2442d8c0acb442e7b4e4",
       "index": 0,
       "kind": "Source",
-      "pool_path": "cbindgen-0.29.0.tar.gz",
-      "remote_url": "https://github.com/mozilla/cbindgen/archive/v0.29.0/cbindgen-0.29.0.tar.gz",
-      "sha256": "6697f449d4a15d814d991249a611af961c97e36d9344c7ced6df35c5c25b40cc",
-      "size": 241396,
-      "token": "https://github.com/mozilla/cbindgen/archive/v0.29.0/cbindgen-0.29.0.tar.gz",
-      "wanted": "cbindgen-0.29.0.tar.gz"
+      "pool_path": "cbindgen-0.29.2.tar.gz",
+      "remote_url": "https://github.com/mozilla/cbindgen/archive/v0.29.2/cbindgen-0.29.2.tar.gz",
+      "sha256": "c7d4d610482390c70e471a5682de714967e187ed2f92f2237c317a484a8c7e3a",
+      "size": 245826,
+      "token": "https://github.com/mozilla/cbindgen/archive/v0.29.2/cbindgen-0.29.2.tar.gz",
+      "wanted": "cbindgen-0.29.2.tar.gz"
     }
   ],
   "lock_format": 2,
@@ -23,10 +23,10 @@
     "dir": "cbindgen",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "0.29.0-1",
+    "evr": "0.29.2-1",
     "name": "cbindgen",
     "release": "1",
-    "version": "0.29.0"
+    "version": "0.29.2"
   },
   "rpmspec_context": {
     "defines": [],
@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "cbindgen.spec",
-    "gost12": "2edd0bd6b37bb5808f6c4667c15e8d8fc8ee3ac600ef1b9f60165a256de16997",
-    "preprocessed_sha256": "4dabc0a5e088a63fd751b23f825b6fc584f04a22e1b572a6d8134dd4e6aad45e",
-    "sha256": "7103523e9fd1bb4340b4a642014d187761791876c611c993f1093ebc3a96b85d"
+    "gost12": "8d63a5aa5f6cc162aced8a6e9ee66afa1f994919bbcc26b6101ad64e154015b9",
+    "preprocessed_sha256": "b0864e1c03f6024053c19fe0702922ca07c1ddb4480f8065c7cd8d7cc53671df",
+    "sha256": "afb591da70266f3943a58f4e17e750037b3eb22fdd439bb40f822d8909d1098b"
   }
 }
