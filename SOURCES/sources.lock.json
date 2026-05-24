@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "cbindgen.spec",
-    "gost12": "7d99da78672775eac40591f035ceb71171a8e253ca386bda3b0072319871d177",
-    "preprocessed_sha256": "eedc07f864268c7a304ef4703b31d86cca9d65487f9ef759f2d31a42ffe4e882",
-    "sha256": "67033feb21f45ff24190dafd42fcb78a3a36e8966183caf0c1ec32d714ad784c"
+    "gost12": "2edd0bd6b37bb5808f6c4667c15e8d8fc8ee3ac600ef1b9f60165a256de16997",
+    "preprocessed_sha256": "4dabc0a5e088a63fd751b23f825b6fc584f04a22e1b572a6d8134dd4e6aad45e",
+    "sha256": "7103523e9fd1bb4340b4a642014d187761791876c611c993f1093ebc3a96b85d"
   }
 }

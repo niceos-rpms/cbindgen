@@ -27,11 +27,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "67033feb21f45ff24190dafd42fcb78a3a36e8966183caf0c1ec32d714ad784c"
+          "value": "7103523e9fd1bb4340b4a642014d187761791876c611c993f1093ebc3a96b85d"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "93e658f18c536f013b2a50004419797d58d181c70edf56400df597e897f6b01f"
+          "value": "5e2e940afe4b3242a2d6236e74eca1f314aac9a6b6547c248f197ba71e510660"
         }
       ],
       "purl": "pkg:rpm/cbindgen@0.29.0-1",
@@ -94,11 +94,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "67033feb21f45ff24190dafd42fcb78a3a36e8966183caf0c1ec32d714ad784c"
+          "value": "7103523e9fd1bb4340b4a642014d187761791876c611c993f1093ebc3a96b85d"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "93e658f18c536f013b2a50004419797d58d181c70edf56400df597e897f6b01f"
+          "value": "5e2e940afe4b3242a2d6236e74eca1f314aac9a6b6547c248f197ba71e510660"
         }
       ],
       "purl": "pkg:rpm/cbindgen@0.29.0-1",
