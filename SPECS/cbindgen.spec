@@ -1,5 +1,5 @@
 Name:           cbindgen
-Version:        0.29.0
+Version:        0.29.2
 Release:        1%{?dist}
 Summary:        Generate C/C++ headers from Rust definitions
 Summary(ru):    Генерация C/C++ заголовков из Rust
@@ -40,5 +40,12 @@ cargo build --release --locked
 %{_bindir}/%{name}
 
 %changelog
+* Sun May 24 2026 NiceOS Team <support@niceos.ru> - 0.29.2-1
+- EN: - Update cbindgen from 0.29.0 to 0.29.2.
+- Upstream 0.29.2 changes serde integration to request the std feature to avoid issues with newer toml versions.
+- RU: - Обновление cbindgen с версии 0.29.0 до 0.29.2.
+- В upstream 0.29.2 изменена интеграция serde: запрашивается feature std для устранения проблем с более новыми версиями toml.
+
+
 * Tue Jan 13 2026 NiceOS Team <niceos@ncsgp.ru> - 0.29.0-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
